@@ -1,0 +1,16 @@
+# Secrets
+.env
+
+# Vector store (rebuilt automatically from data/documents on first run)
+chroma_db/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.egg-info/
+
+# OS
+.DS_Store
+Thumbs.db
