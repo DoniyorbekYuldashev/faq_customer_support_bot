@@ -37,7 +37,7 @@ COMPANY = {
 # free tier `:free` variants are rate-limited but cost nothing.
 # Browse free models at https://openrouter.ai/models?max_price=0
 OPENROUTER_BASE_URL = "https://openrouter.ai/api/v1"
-MODEL_NAME = "deepseek/deepseek-chat-v3-0324:free"
+MODEL_NAME = "meta-llama/llama-3.3-70b-instruct:free"
 
 # Optional headers OpenRouter recommends for free-tier traffic (used for
 # attribution on their leaderboard - safe to leave as-is).
