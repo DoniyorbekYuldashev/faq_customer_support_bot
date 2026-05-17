@@ -32,15 +32,15 @@ COMPANY = {
     "hours": "Monday to Friday, 9:00am - 6:00pm EST",
 }
 
-# --- LLM (OpenRouter, OpenAI-compatible API) ---------------------------------
-# OpenRouter exposes many models behind one OpenAI-compatible endpoint. The
-# free tier `:free` variants are rate-limited but cost nothing.
-# Browse free models at https://openrouter.ai/models?max_price=0
-OPENROUTER_BASE_URL = "https://openrouter.ai/api/v1"
-MODEL_NAME = "meta-llama/llama-3.3-70b-instruct:free"
+# --- LLM (Google AI Studio - Gemini via OpenAI-compatible endpoint) ----------
+# Google's Gemini models are exposed through an OpenAI-compatible API, so the
+# OpenAI Python SDK works as-is by just changing the base URL.
+# Free tier: 15 requests/min, 1500/day on gemini-2.5-flash. Reliable.
+# Get a free key at https://aistudio.google.com/app/apikey
+OPENROUTER_BASE_URL = "https://generativelanguage.googleapis.com/v1beta/openai/"
+MODEL_NAME = "gemini-2.5-flash"
 
-# Optional headers OpenRouter recommends for free-tier traffic (used for
-# attribution on their leaderboard - safe to leave as-is).
+# Kept for backward compatibility (ignored by Google's endpoint).
 OPENROUTER_REFERER = "https://github.com/your-username/autocare-support"
 OPENROUTER_TITLE = "AutoCare Support Assistant"
 
